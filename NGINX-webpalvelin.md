@@ -27,3 +27,6 @@ Palvelimen statuksen voi tarkistaa komennolla:
 sudo systemctl status nginx
 
 ```
+
+## Hakemistot
+Web-sivujen juurihakemisto on `/usr/share/nginx/html` ja asetukset löytyvät `/etc/nginx/nginx.conf ` -tiedostosta.
